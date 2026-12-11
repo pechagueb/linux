@@ -1,5 +1,5 @@
 # Fastfetch Widget 
-## (Optimizado para Omarchy)
+(Optimizado para Omarchy)
 
 Un widget de escritorio para Omarchy/Hyprland que muestra la salida de Fastfetch como una tarjeta translúcida sobre el fondo de pantalla. Se mantiene detrás de las ventanas, no toma el foco y refresca la información cada cinco segundos.
 
