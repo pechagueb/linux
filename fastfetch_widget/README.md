@@ -1,4 +1,5 @@
-# Fastfetch Desktop Widget
+# Fastfetch Widget 
+## (Optimizado para Omarchy)
 
 Un widget de escritorio para Omarchy/Hyprland que muestra la salida de Fastfetch como una tarjeta translúcida sobre el fondo de pantalla. Se mantiene detrás de las ventanas, no toma el foco y refresca la información cada cinco segundos.
 
@@ -13,23 +14,22 @@ El widget usa Quickshell y la configuración personal de Fastfetch de cada usuar
 
 ## Instalación
 
-Clona el repositorio en una ubicación estable dentro de tu usuario:
+Descarga los ficheros en una ubicación estable dentro de tu usuario (ej: /.local/share/fastfetch-widget/fastfetch-widget) y dale permisos de ejecución al script:
 
 ```bash
-git clone https://github.com/<tu-usuario>/fastfetch-desktop-widget.git ~/.local/share/fastfetch-desktop-widget
 chmod +x ~/.local/share/fastfetch-desktop-widget/fastfetch-widget
 ```
 
 Abre `~/.config/hypr/autostart.lua` y añade esta línea para que el widget se inicie con tu sesión:
 
 ```lua
-o.launch_on_start(os.getenv("HOME") .. "/.local/share/fastfetch-desktop-widget/fastfetch-widget")
+o.launch_on_start(os.getenv("HOME") .. "/.local/share/fastfetch-widget/fastfetch-widget")
 ```
 
 Si el archivo ya contiene llamadas a `o.launch_on_start`, añade la nueva línea junto a ellas. Inicia una nueva sesión de Hyprland o ejecuta el archivo del widget manualmente para probarlo:
 
 ```bash
-~/.local/share/fastfetch-desktop-widget/fastfetch-widget
+~/.local/share/fastfetch-widget/fastfetch-widget
 ```
 
 ## Personalización
@@ -43,10 +43,7 @@ La posición, tamaño, transparencia y frecuencia de actualización se pueden aj
 Elimina la llamada `o.launch_on_start(...)` que añadiste a `~/.config/hypr/autostart.lua` y borra el directorio instalado:
 
 ```bash
-rm -rf ~/.local/share/fastfetch-desktop-widget
+rm -rf ~/.local/share/fastfetch-widget
 ```
-
-## Licencia
-
-El repositorio no especifica todavía una licencia. Añade una antes de redistribuirlo públicamente si quieres conceder permisos explícitos de uso, modificación y redistribución.
+modificación y redistribución.
 
