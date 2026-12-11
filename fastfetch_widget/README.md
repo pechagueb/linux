@@ -45,5 +45,5 @@ Elimina la llamada `o.launch_on_start(...)` que añadiste a `~/.config/hypr/auto
 ```bash
 rm -rf ~/.local/share/fastfetch-widget
 ```
-modificación y redistribución.
+![imagen](fastfetch-widget.png)
 
