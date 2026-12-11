@@ -17,7 +17,7 @@ El widget usa Quickshell y la configuración personal de Fastfetch de cada usuar
 Descarga los ficheros en una ubicación estable dentro de tu usuario (ej: /.local/share/fastfetch-widget/fastfetch-widget) y dale permisos de ejecución al script:
 
 ```bash
-chmod +x ~/.local/share/fastfetch-desktop-widget/fastfetch-widget
+chmod +x ~/.local/share/fastfetch-widget/fastfetch-widget
 ```
 
 Abre `~/.config/hypr/autostart.lua` y añade esta línea para que el widget se inicie con tu sesión:
